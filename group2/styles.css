@@ -1,0 +1,38 @@
+body{
+    background-color: black;
+}
+
+h1{
+    color: white;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}   
+
+h4{
+    color: white;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+p{
+    text-align: center;
+}
+
+.column{
+    float: left;
+    width: 14%;
+    padding: 15px;
+}
+
+.row::after{
+    content: "";
+    clear: both;
+    direction: table;
+}
+
+.large button{
+    width: 200px;      
+    height: 60px;     
+    padding: 10px; 
+    font-size: 18px; 
+}
