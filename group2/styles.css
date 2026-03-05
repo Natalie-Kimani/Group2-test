@@ -1,33 +1,39 @@
 body{
     background-color: black;
+    background-image: url(../assets/aaaaah.webp);
+    background-size: cover;
 }
 
 h1{
-    color: white;
-    text-align: center;
+    color: rgb(245, 2, 2);
+    text-align: left;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}   
+    margin-bottom: 150px;
+    text-shadow: 2px 2px 5px rgb(255, 2, 2);
+    font-size: 250%;
+}  
+
+h2{
+    color: white; 
+    text-align: center;   
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 230%;
+    font-weight: 1000;
+}
 
 h4{
     color: white;
     text-align: center;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 130%;
 }
 
 p{
     text-align: center;
 }
 
-.column{
-    float: left;
-    width: 14%;
-    padding: 15px;
-}
-
-.row::after{
-    content: "";
-    clear: both;
-    direction: table;
+.row:{
+    text-align: center;
 }
 
 .large button{
@@ -35,4 +41,33 @@ p{
     height: 60px;     
     padding: 10px; 
     font-size: 18px; 
+}
+
+.profile img{
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.profile img:hover{
+    transform: scale(1.1);
+}
+
+.profile{
+    text-align: center;
+}
+
+.row{
+    color: white;
+    margin-top: 8px;
+}
+
+.profile:hover .row{
+    color: rgb(5, 200, 254);
+}
+
+.profile{
+    float: left;
+    width: 14%;
+    padding: 15px;
+    gap: 20px 40px;
 }
